@@ -1,0 +1,6 @@
+exog
+sin(hora)
+cos(hora)
+feature scaling: robust
+p = 4
+q = 3
